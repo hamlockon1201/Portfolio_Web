@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamol Sittipornphan | Professional Video Editor & Visual Storyteller</title>
+    <meta name="description"
+        content="Portfolio of Kamol Sittipornphan, a professional Video Editor specializing in cinematic storytelling, commercial reels, and color grading. Explore recent video and photo work.">
+    <!-- นำเข้า Google Fonts: Montserrat และ Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Outfit:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- เชื่อมต่อไฟล์ CSS หลัก -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- เลเยอร์พื้นหลังสำหรับแสดงพื้นผิวลายหินอ่อน (Dark Marble) -->
+    <div class="marble-bg-overlay"></div>
+
+    <!-- ส่วนหัวของเว็บไซต์ (Navigation Bar) -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo" id="logo-link">
+                <span class="logo-text">Kamol </span>
+                <span class="logo-sub">Sittipornphan</span>
+            </a>
+            <!-- เมนูนำทางไปยังส่วนต่างๆ ของหน้า -->
+            <nav class="navbar" id="main-navbar">
+                <a href="#home" class="nav-link active" id="nav-home">Home</a>
+                <a href="#portfolio" class="nav-link" id="nav-portfolio">Portfolio</a>
+                <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+            </nav>
+            <!-- ปุ่มสำหรับเปิด/ปิดเมนูบนอุปกรณ์พกพา -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- เนื้อหาหลักของเว็บไซต์ -->
+    <main>
+        <!-- Hero Section: ส่วนแนะนำตัวและผลงานที่โดดเด่น -->
+        <section id="home" class="hero-section scroll-reveal">
+            <div class="hero-glass-container">
+                <div class="hero-content-wrapper">
+                    <div class="hero-text-content">
+                        <span class="subtitle-badge">Professional Video Editor</span>
+                        <h1 class="hero-title">Kamol Sittipornphan</h1>
+                        <p class="hero-description">
+                            Crafting compelling narratives through high-end cinematic editing, precise pacing, and
+                            meticulous color grading. Helping brands and creators turn visual concepts into immersive
+                            sensory stories.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#portfolio" class="btn btn-primary" id="btn-explore">Explore Works</a>
+                            <a href="#contact" class="btn btn-secondary" id="btn-contact-hero">Get in Touch</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section: ส่วนแสดงผลงานวิดีโอและภาพถ่าย -->
+        <section id="portfolio" class="portfolio-section scroll-reveal">
+            <div class="section-header">
+                <h2 class="section-title">Featured Works</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">A curated collection of video editing, color grading, and photography
+                    projects.</p>
+            </div>
+
+            <!-- ปุ่มตัวกรองสำหรับเลือกดูตามประเภทผลงาน -->
+            <div class="portfolio-filters" id="portfolio-filters">
+                <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+                <button class="filter-btn" data-filter="video" id="filter-video">Video Editing</button>
+                <button class="filter-btn" data-filter="photo" id="filter-photo">Photography</button>
+            </div>
+
+            <!-- กลุ่มผลงานแยกประเภท -->
+            <div class="portfolio-groups-container" id="portfolio-groups-container">
+                
+                <!-- กลุ่มผลงานประเภทวิดีโอ -->
+                <div class="portfolio-group" id="group-video">
+                    <h3 class="portfolio-group-title">Video Editing</h3>
+                    <div class="portfolio-grid">
+                        <!-- ตัวอย่างผลงานประเภทวิดีโอ -->
+                        <div class="portfolio-card video-card" data-category="video" id="card-video-1">
+                            <div class="card-media-wrapper">
+                                <video class="card-img" src="Video/AT_01.mp4#t=1" preload="metadata"></video>
+                                <div class="card-overlay">
+                                    <div class="play-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="play-icon">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">VIDEO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 7 (Video) - ผลงานชิ้นใหม่ -->
+                        <div class="portfolio-card video-card" data-category="video" id="card-video-5">
+                            <div class="card-media-wrapper">
+                                <video class="card-img" src="Video/reels_shot_Draft03.mp4#t=1" preload="metadata"></video>
+                                <div class="card-overlay">
+                                    <div class="play-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="play-icon">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">VIDEO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 13 (Video) - Direct Link Video -->
+                        <div class="portfolio-card video-card" data-category="video" id="card-video-6">
+                            <div class="card-media-wrapper">
+                                <img src="work_video.png" alt="Cinematic Travel Vlog Preview" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="play-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="play-icon">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">VIDEO</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- กลุ่มผลงานประเภทภาพถ่าย -->
+                <div class="portfolio-group" id="group-photo">
+                    <h3 class="portfolio-group-title">Photography</h3>
+                    <div class="portfolio-grid">
+                        <!-- ตัวอย่างผลงานประเภทภาพถ่าย -->
+                        <div class="portfolio-card photo-card" data-category="photo" id="card-photo-1">
+                            <div class="card-media-wrapper">
+                                <img src="Photo/DSC04618.jpg" alt="Tokyo Rain Portrait" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 (Photo) -->
+                        <div class="portfolio-card photo-card" data-category="photo" id="card-photo-2">
+                            <div class="card-media-wrapper">
+                                <img src="Photo/DSC04639.jpg" alt="Obsidian Architecture" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 6 (Photo) -->
+                        <div class="portfolio-card photo-card" data-category="photo" id="card-photo-3">
+                            <div class="card-media-wrapper">
+                                <img src="Photo/DSC04650.jpg" alt="Noir Street Portrait" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 7 (Photo) -->
+                        <div class="portfolio-card photo-card hide" data-category="photo" id="card-photo-4">
+                            <div class="card-media-wrapper">
+                                <img src="Photo/DSC04661.jpg" alt="Neon Streets" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 8 (Photo) -->
+                        <div class="portfolio-card photo-card hide" data-category="photo" id="card-photo-5">
+                            <div class="card-media-wrapper">
+                                <img src="Photo/DSC04671.jpg" alt="City Lights" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 9 (Photo) -->
+                        <div class="portfolio-card photo-card hide" data-category="photo" id="card-photo-6">
+                            <div class="card-media-wrapper">
+                                <img src="Photo/DSC04674.jpg" alt="Visual Horizon" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 10 (Photo) -->
+                        <div class="portfolio-card photo-card hide" data-category="photo" id="card-photo-7">
+                            <div class="card-media-wrapper">
+                                <img src="Photo/DSC04676.jpg" alt="Nocturnal Moods" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 11 (Photo) - New Downloaded Photo -->
+                        <div class="portfolio-card photo-card hide" data-category="photo" id="card-photo-8">
+                            <div class="card-media-wrapper">
+                                <img src="Photo/DSC04680.jpg" alt="Shibuya Neon Portrait" class="card-img">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 12 (Photo) - Direct Link Photo -->
+                        <div class="portfolio-card photo-card hide" data-category="photo" id="card-photo-9">
+                            <div class="card-media-wrapper">
+                                <img src="https://lh3.googleusercontent.com/d/1_D2cl7h8UuSPg6mqGVJ4BhnjfY7R_e4a"
+                                    alt="Cyberpunk Alleyway" class="card-img" crossorigin="anonymous">
+                                <div class="card-overlay">
+                                    <div class="zoom-btn-circle">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="zoom-icon">
+                                            <path
+                                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                                        </svg>
+                                    </div>
+                                    <span class="media-type-tag">PHOTO</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section: ส่วนช่องทางการติดต่อ -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-header">
+                <h2 class="section-title">Start a Project</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Let's work together to create high-impact, story-driven visuals.</p>
+            </div>
+
+            <div class="contact-container">
+                <!-- ข้อมูลการติดต่อและโซเชียลมีเดีย -->
+                <div class="contact-info-panel">
+                    <h3>Contact Information</h3>
+                    <p class="contact-panel-desc">Have a creative idea, an editing gig, or photography project in mind?
+                        Reach out and let's make it a reality.</p>
+
+                    <div class="contact-details">
+                        <a href="mailto:kamol.sitt@email.com" class="contact-detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="contact-icon">
+                                <path
+                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                            <span>kamol.sitt@email.com</span>
+                        </a>
+                        <div class="contact-detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="contact-icon">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                            </svg>
+                            <span>Bangkok, Thailand</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="GitHub">
+                            <!-- GitHub Simple Icon SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="svg-inline">
+                                <path
+                                    d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="svg-inline">
+                                <path
+                                    d="M23.498 6.163a3.003 3.003 0 00-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.508a3.003 3.003 0 00-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 002.11 2.11C4.483 20.455 12 20.455 12 20.455s7.517 0 9.388-.508a3.003 3.003 0 002.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="svg-inline">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Your Name</label>
+                            <input type="text" id="form-name" required placeholder="e.g. John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Your Email</label>
+                            <input type="email" id="form-email" required placeholder="e.g. john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" required placeholder="e.g. Editing Collaboration">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Your Message</label>
+                            <textarea id="form-message" rows="5" required
+                                placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="form-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal / Lightbox: หน้าต่างป๊อปอัปสำหรับแสดงรายละเอียดผลงานเมื่อกดคลิก -->
+    <div class="modal-backdrop" id="media-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-content-wrapper" id="modal-content-wrapper">
+                <!-- JavaScript will populate media content here dynamically -->
+            </div>
+            <div class="modal-caption-wrapper">
+                <span class="modal-tag" id="modal-media-tag">VIDEO</span>
+                <h4 class="modal-title" id="modal-media-title">Project Title</h4>
+                <p class="modal-desc" id="modal-media-desc">Project Description</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification: ข้อความแจ้งเตือนเมื่อส่งแบบฟอร์มสำเร็จ -->
+    <div class="toast-notification" id="toast-notification">
+        <span class="toast-message">Message sent successfully!</span>
+    </div>
+
+    <!-- Footer: ส่วนท้ายของเว็บไซต์ -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Kamol Sittipornphan. All rights reserved.</p>
+            <p class="footer-credit">Minimal Marble Design System</p>
+        </div>
+    </footer>
+
+    <!-- เชื่อมต่อไฟล์ JavaScript หลัก -->
+    <script src="script.js"></script>
+</body>
+
+</html>
